@@ -42,7 +42,7 @@ Raksha/
 | Frontend       | React.js, TypeScript, Vite, Tailwind CSS          |
 | Backend        | Node.js, Express.js, REST API, TypeScript         |
 | Database       | MongoDB, Mongoose ODM                             |
-| Authentication | JWT, bcrypt (configured for future modules)       |
+| Authentication | JWT, bcrypt (implemented)                          |
 | AI service     | Python, FastAPI — rule-based `raksha-risk-v1`; Gemini explains only |
 | Location       | Browser/Device Geolocation API                    |
 | Maps           | OpenStreetMap + Leaflet (where configured)        |
