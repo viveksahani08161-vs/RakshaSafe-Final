@@ -26,8 +26,6 @@ Validation: 36 unit suites (127 checks), 67 integration cases, 101 live API case
 🔴 Live demo: https://rakshasafe-frontend.pages.dev
 🔗 Source code: https://github.com/viveksahani08161-vs/RakshaSafe-Final
 
-Grateful to Asst. Prof. Sourabh Suryawanshi and D.T.S.S. College of Commerce (Autonomous), Mumbai, for their guidance throughout the project.
-
 #WomenSafety #DisasterManagement #FinalYearProject #SoftwareEngineering #FullStackDevelopment
 ```
 
@@ -94,5 +92,4 @@ React, TypeScript, Node.js, Express.js, MongoDB, FastAPI, Python, Tailwind CSS, 
 
 - Paste the post into LinkedIn and check that both links are clickable.
 - Add a screenshot or short demo clip of the live app if you have one (strongly recommended).
-- Tag your guide/college only if you are comfortable doing so.
 - After posting, add the same project to the **Projects** section using entry #3 above.
