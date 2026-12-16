@@ -1,51 +1,98 @@
-# LinkedIn post — RakshaSafe
+# RakshaSafe — LinkedIn launch kit
 
-Copy the block below and paste it into a new LinkedIn post from your mobile.
-The live demo link and the public GitHub link are both included.
+Everything you need to publish this project professionally on LinkedIn.
+Open this file on your phone, copy the block you want, and paste it into LinkedIn.
 
-## Ready-to-paste post
+---
 
-```text
-🚀 Excited to share my final-year project — RakshaSafe!
-
-🔴 Live now: https://rakshasafe-frontend.pages.dev
-
-AI-powered women safety and disaster emergency response system — one SOS tap becomes a scored, located, notified and assigned emergency response.
-
-🔹 Deterministic risk engine raksha-risk-v1 — explainable 0–100 score (Gemini only explains, never decides)
-🔹 One-tap SOS with GPS — honest denied/unavailable states
-🔹 Live nearby hospitals & police via OpenStreetMap, weather via Open-Meteo
-🔹 Citizen, Admin (live MongoDB dashboard) and Responder panels
-🔹 In-app alerts delivered; SMS/Email clearly marked NOT_CONFIGURED
-
-Tech: React 19 + TypeScript + Vite + Tailwind 4 + Leaflet | Node.js + Express + MongoDB | Python + FastAPI
-
-Tested at 5 levels: 36 unit suites / 127 checks, 67 integration cases, 101 live API cases across 27 modules, 16 E2E journeys (15 passed, 1 documented layout defect).
-
-🔗 GitHub: https://github.com/viveksahani08161-vs/RakshaSafe-Final
-
-Grateful to Asst. Prof. Sourabh Suryawanshi and D.T.S.S. College of Commerce (Autonomous), Mumbai.
-
-#WomenSafety #DisasterManagement #FinalYearProject #FullStack #React #FastAPI #MongoDB #AI
-```
-
-## Shorter version (if you prefer)
+## 1. Professional feed post (recommended)
 
 ```text
-🚀 RakshaSafe is LIVE — my final-year women safety & disaster response project!
+🚀 Introducing RakshaSafe — a final-year project built to turn a single SOS tap into a coordinated emergency response.
 
-One SOS tap → GPS location → explainable risk score → nearby help → role-based response panels.
+RakshaSafe is a women safety and disaster management system that brings location-aware alerts, explainable risk scoring and role-based coordination into one web application.
+
+What it does:
+• One-tap SOS captures the user's GPS location and creates an incident — with honest "denied / unavailable" states instead of fabricated coordinates.
+• A deterministic risk engine (raksha-risk-v1) produces an explainable 0–100 score. Gemini is used only to phrase the explanation; it never makes the decision.
+• Nearby hospitals and police are surfaced through OpenStreetMap, with weather context from Open-Meteo.
+• Three role-based panels: Citizen, Admin (live MongoDB dashboard) and Responder (team-scoped assignments).
+• In-app notifications are delivered; SMS and email channels are explicitly marked NOT_CONFIGURED.
+
+Tech stack: React 19, TypeScript, Vite, Tailwind CSS 4, Leaflet | Node.js, Express, MongoDB | Python, FastAPI.
+
+Validation: 36 unit suites (127 checks), 67 integration cases, 101 live API cases across 27 modules, and 16 end-to-end journeys — 15 passed, 1 documented layout defect.
 
 🔴 Live demo: https://rakshasafe-frontend.pages.dev
 🔗 Source code: https://github.com/viveksahani08161-vs/RakshaSafe-Final
 
-Built with React, Node/Express, MongoDB and Python FastAPI. Honest by design: in-app alerts delivered, SMS/Email clearly NOT_CONFIGURED.
+Grateful to Asst. Prof. Sourabh Suryawanshi and D.T.S.S. College of Commerce (Autonomous), Mumbai, for their guidance throughout the project.
 
-#WomenSafety #FinalYearProject #FullStack #MongoDB #FastAPI
+#WomenSafety #DisasterManagement #FinalYearProject #SoftwareEngineering #FullStackDevelopment
 ```
 
-## Links
+---
 
-- Live frontend: https://rakshasafe-frontend.pages.dev
-- Live backend health: https://rakshasafe-final-s4fsq.faable.link/api/health
-- GitHub repository: https://github.com/viveksahani08161-vs/RakshaSafe-Final
+## 2. Short version (for a quicker update)
+
+```text
+🚀 RakshaSafe is live — my final-year project in women safety and disaster response.
+
+One SOS tap → GPS location → explainable risk score → nearby help → role-based response panels.
+
+Built with React, Node.js/Express, MongoDB and Python FastAPI. Honest by design: in-app alerts delivered, SMS/Email clearly NOT_CONFIGURED.
+
+🔴 Live demo: https://rakshasafe-frontend.pages.dev
+🔗 Source code: https://github.com/viveksahani08161-vs/RakshaSafe-Final
+
+#WomenSafety #FinalYearProject #FullStackDevelopment #MongoDB #FastAPI
+```
+
+---
+
+## 3. LinkedIn "Projects" section entry
+
+Use this when adding a project to your LinkedIn profile (**Profile → Add to profile → Projects**).
+
+**Project name**
+
+```text
+RakshaSafe — Women Safety & Disaster Response System
+```
+
+**Description**
+
+```text
+A full-stack emergency response platform that turns a single SOS tap into a scored, located, notified and assigned response. Built with React 19, TypeScript, Vite, Tailwind CSS 4 and Leaflet on the frontend; Node.js, Express and MongoDB on the backend; and a Python/FastAPI risk engine. Features include one-tap SOS with GPS, deterministic 0–100 risk scoring with explanations, nearby hospitals and police via OpenStreetMap, weather context from Open-Meteo, and Citizen/Admin/Responder role panels. In-app notifications are delivered; SMS/Email are explicitly NOT_CONFIGURED.
+```
+
+**Project URL**
+
+```text
+https://rakshasafe-frontend.pages.dev
+```
+
+**Skills to tag**
+
+```text
+React, TypeScript, Node.js, Express.js, MongoDB, FastAPI, Python, Tailwind CSS, Leaflet, REST APIs, Full-Stack Development
+```
+
+---
+
+## 4. Links (for quick reference)
+
+| What | Link |
+| ---- | ---- |
+| Live frontend | https://rakshasafe-frontend.pages.dev |
+| Live backend health | https://rakshasafe-final-s4fsq.faable.link/api/health |
+| GitHub repository | https://github.com/viveksahani08161-vs/RakshaSafe-Final |
+
+---
+
+## 5. Before you post — quick checklist
+
+- Paste the post into LinkedIn and check that both links are clickable.
+- Add a screenshot or short demo clip of the live app if you have one (strongly recommended).
+- Tag your guide/college only if you are comfortable doing so.
+- After posting, add the same project to the **Projects** section using entry #3 above.
